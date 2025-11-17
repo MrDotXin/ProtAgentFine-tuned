@@ -1,5 +1,17 @@
 
 
+## 首先使用conda 安装环境
+
+```
+conda create -n ProtAgent python=3.10
+```
+
+```
+conda activate ProtAgent
+```
+
+
+
 ## 首先安装ag2以及配套openai
 
 ```
