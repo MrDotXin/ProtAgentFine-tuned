@@ -1,0 +1,15 @@
+OPENAI_API_KEY=
+OPENAI_API_BASE=
+
+OPENAI_MODEL=
+EMBEDDING_MODEL=
+
+# hugging face token
+HF_TOKEN=
+
+
+# hugging face endpoint
+HF_ENDPOINT=
+
+CHROMA_KEY=
+

@@ -1,0 +1,10 @@
+seaborn
+py3Dmol
+prody
+chromadb
+Bio==1.7.1
+biopython==1.84
+generate-chroma==1.0.0
+llama-index
+llama-index-embeddings-huggingface
+torch==2.4.1

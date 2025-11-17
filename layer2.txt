@@ -1,0 +1,2 @@
+transformers==4.57.1
+numpy==1.26.4
